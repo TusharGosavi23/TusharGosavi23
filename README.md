@@ -1,7 +1,5 @@
 # Hi there, I'm Tushar Gosavi! 👋
 
-![Header](https://github.com/TusharGosavi23/TusharGosavi23/raw/main/header-image.png)
-
 ## 🚀 About Me
 
 - 🎓 **Computer Engineering Student**
