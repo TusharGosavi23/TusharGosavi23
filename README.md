@@ -1,6 +1,6 @@
 # Hi there, I'm Tushar Gosavi! 👋
 
-![Header](https://github.com/your-username/your-username/raw/main/header-image.png)
+![Header](https://github.com/TusharGosavi23/TusharGosavi23/raw/main/header-image.png)
 
 ## 🚀 About Me
 
@@ -54,6 +54,21 @@
 - 💡 Provides admin privileges for managing book information.
 - ⚙️ Built using **Express.js** and **MongoDB**.
 
+  ### **4. QuizApp**
+- 🌟 **[Repository Link](https://github.com/TusharGosavi23/Quiz_App.git)**
+- 💡 A dynamic quiz application with multiple categories and timer-based challenges.
+- 🎯 Built using **React.js** and **Node.js**, with a focus on interactive UI and real-time score updates.
+
+### **5. Ochi-Clone**
+- 🌟 **[Repository Link](https://github.com/TusharGosavi23/Ochi-Clone.git)**
+- 💡 A clone of the popular video-streaming platform with features like video search and recommendations.
+- 📺 Developed using **React.js**, **Redux**, and **Firebase** for backend storage.
+
+### **6. GeoProfile**
+- 🌟 **[Repository Link](https://github.com/TusharGosavi23/GeoProfile.git)**
+- 💡 A web app to view profiles and explore user locations interactively on a map.
+- 🗺️ Integrated **Mapbox** for geolocation mapping, with **React.js** for frontend and **Node.js** for backend.
+
 ---
 
 ## 📈 GitHub Stats
@@ -65,8 +80,8 @@
 
 ## 📫 Let's Connect!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-gosavi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://your-portfolio-link.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-gosavi-121374261/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tushar-gosavi.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tushargosavi5917@gmail.com)
 
 ---
