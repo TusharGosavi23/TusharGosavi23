@@ -60,7 +60,7 @@
 ### **5. Ochi-Clone**
 - 🌟 **[Repository Link](https://github.com/TusharGosavi23/Ochi-Clone.git)**
 - 💡 A clone of the popular video-streaming platform with features like video search and recommendations.
-- 📺 Developed using **React.js**, **Redux**, and **Firebase** for backend storage.
+- 📺 Developed using **React.js**
 
 ### **6. GeoProfile**
 - 🌟 **[Repository Link](https://github.com/TusharGosavi23/GeoProfile.git)**
