@@ -76,7 +76,7 @@
 
 ---
 
-![Current Streak](https://streak-stats.demolab.com/?user=TusharGosavi23&theme=radical)
+
 ## 📫 Let's Connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tushar-gosavi-121374261/)
