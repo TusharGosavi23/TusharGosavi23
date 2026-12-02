@@ -1,4 +1,4 @@
-# Hi there, I'm Tushar Gosavi! 👋
+# Hi there, I'm Tushar Gosavi! 
 
 ## 🚀 About Me
 
